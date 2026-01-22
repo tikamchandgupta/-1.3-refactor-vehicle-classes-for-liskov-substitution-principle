@@ -4,10 +4,14 @@ public class ElectricCar extends Vehicle{
     public ElectricCar(){
         this.wheels = 4;
         this.fuel = "Electircity";
-        this.AirConditioning = true;
+        this.airConditioning = true;
     }
     @Override
-    public void drive(){
-        System.out.println("Electirc car has started");
+    public void startEngine(){
+        System.out.println("ElectircCar's engine started");
+    }
+    @Override
+    public void stopEngine(){
+        System.out.println("ElectricCar's engine stopped");
     }
 }
